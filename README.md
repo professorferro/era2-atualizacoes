@@ -1,8 +1,8 @@
-# Atualizações do ERA 2.0
+# Atualizações do ERA
 
-Pacotes assinados que o programa ERA 2.0 (Ergonomic Risk Analysis) baixa sozinho.
+Pacotes assinados que o programa ERA (Ergonomic Risk Analysis) baixa sozinho.
 
-- `ultima.json` informa a versão mais nova.
-- `ERA-2.0-x.y.z.era` é o pacote. O programa só aceita arquivos com a assinatura digital do autor.
+- `v5/`: ERA 5.0 em diante. `ultima.json` informa a versão mais nova e o arquivo `.era` é o pacote.
+- `ultima.json` e `ERA-2.0-2.4.0.era`, na raiz: última versão do ERA 2.0.
 
-Não é preciso baixar nada daqui.
+O programa só aceita arquivos com a assinatura digital dos autores. Não é preciso baixar nada daqui.
